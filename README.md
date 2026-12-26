@@ -1,0 +1,1 @@
+Audits systemd timer schedules and MIDI automation triggers listed in a YAML file, emitting flat key=value lines capped by MAX_LINES.
